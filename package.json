@@ -1,6 +1,7 @@
 {
   "name": "awesome-web",
   "version": "0.1.0",
+  "license": "SEE LICENSE IN LICENSE",
   "private": true,
   "dependencies": {
     "@emotion/react": "^11.9.3",
